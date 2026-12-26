@@ -1,2 +1,65 @@
-# S.I.A._j_transient_channel_impedance_evolution
-Computational modeling and analytical simulation of transient channel impedance evolution during UHV breakdown. Features time-resolved piecewise arc current mapping, semi-logarithmic plasma impedance tracking, and distinct multi-phase temporal zoning.
+# Transient Channel Impedance Evolution — Analytical Simulation
+
+This component implements the mathematical modeling and computational simulation of the transient plasma channel impedance ($Z_{\text{plasma}}$) during ultra-high vacuum (UHV) breakdown events. It evaluates the dynamic interplay between voltage decay and piecewise arc current over a nanosecond-scale transit timeline ($\tau = 383$ ns).
+
+## 📊 Visual Output
+
+The script generates a high-resolution semilogy visualization that maps the electrical collapse across three distinct operational regimes:
+
+* **Temporal Phase Zoning:** A color-coded background segmentation distinguishing the physical states of the discharge:
+  * **Phase 1 (Light Gray):** High Impedance regime spanning from 0 to 250 ns.
+  * **Phase 2 (Light Blue):** Energy Transfer interval from 250 to 330 ns.
+  * **Phase 3 (Light Red):** Total Ballistic Collapse leading up to the final transit limit.
+* **Plasma Impedance Trajectory:** A continuous semi-logarithmic curve tracking $Z_{\text{plasma}}(t)$ in Ohms ($\Omega$), bounded by vertical indicators for phase limits and a dotted terminal asymptote at $\tau = 383$ ns.
+
+## 🛠️ Technical Details & Specifications
+
+* **Mathematical Foundations:** Computes the transient plasma impedance using the relation:
+  $$Z_{\text{plasma}}(t) = R_{\text{arc}} + \frac{V(t)}{I_{\text{arc}}(t)}$$
+  where $V(t)$ follows a non-linear scaling law and $I_{\text{arc}}(t)$ is determined via a multi-interval piecewise continuous function representing arc core growth and subsequent decay.
+* **Core Dependencies:** `numpy`, `matplotlib`.
+* **Execution Paradigm:** Built using standard `matplotlib.pyplot` formatting updates to ensure publishing-quality figures with standalone visualization scaling.
+
+## 🚀 Quick Start
+
+1. Ensure you have the required dependencies installed:
+   ```bash
+   pip install numpy matplotlib
+   ```
+
+2. Run the computational script:
+   ```bash
+   python transient_channel_impedance_evolution.py
+   ```
+
+## ⚖️ Legal Notice & Institutional Disclaimer
+
+### Copyright & Intellectual Property
+**Second Edition: Expanded and Revised**
+© 2026, Javier Hidalgo Fernández. All rights reserved.
+**ISBN:** 979-81-5319-284-0 
+**D.L.:** CO 2406-2026
+
+Without the written authorization of the copyright holder, the reproduction of this work, in whole or in part, is strictly prohibited. This explicitly includes the extraction, isolation, translation, or reuse for commercial purposes of the all-original Python source code scripts, and technical illustrations.
+
+### Institutional Disclaimer & Academic Independence Statement
+This academic work is an independent development that builds upon the public solution to the “Week 15: Maximal gravity” problem authored by David Morin (Department of Physics, Harvard University) on December 23, 2002. The simulations and adaptations to the electric field presented herein were designed, coded, and executed independently using Python, without the intervention of the original author.  This publication is an independent academic endeavor and is not affiliated with, sponsored by, or endorsed by David Morin or Harvard University.
+
+### Digital Registry & Indexing
+This volume and its associated technical supplements are officially registered in the **Safe Creative** international copyright registry under the verification tracking code: `2612208007842`. 
+
+In strict compliance with global Open Science paradigms, the preliminary research manuscripts, source datasets, and executable computational models linked to this monograph are permanently archived and indexed for scholarly review across international scientific repositories, including **Zenodo (CERN)** and the **ResearchGate Scientific Network**.
+
+* **Zenodo (CERN):** *https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hidalgo%20Fern%C3%A1ndez%2C%20Javier%22&l=list&p=1&s=10&sort=bestmatch*
+
+* **ResearchGate:**
+*https://www.researchgate.net/profile/Javier-Hidalgo-Fernandez-2*
+
+## 📄 Open-Source Code License
+
+The computational Python source code contained in this repository is distributed openly under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
+
+Under the explicit legal provisions of this Creative Commons framework:	
+* **Attribution (BY):** You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+* **Non-Commercial (NC):** You may not use this material or the underlying source code for commercial purposes, commercial distributions, or direct financial gain.
+* **No-Derivatives (ND):** If you remix, transform, or build upon the material, you may not distribute the modified material or derivative source code.
