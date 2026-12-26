@@ -4,7 +4,7 @@ This component implements the mathematical modeling and computational simulation
 
 ## 📊 Visual Output
 
-The script generates a high-resolution semilogy visualization that maps the electrical collapse across three distinct operational regimes:ññññññ
+The script generates a high-resolution semilogy visualization that maps the electrical collapse across three distinct operational regimes:
 
 * **Temporal Phase Zoning:** A color-coded background segmentation distinguishing the physical states of the discharge:
   * **Phase 1 (Light Gray):** High Impedance regime spanning from 0 to 250 ns.
